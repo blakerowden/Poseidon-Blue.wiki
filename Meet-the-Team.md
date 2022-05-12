@@ -1,8 +1,8 @@
 Insert team photo
 
-## Boston O'Neill
+## Boston O'Neill - Role
 - Paragraph justifying involvement
 ## Blake Rowden - Role
 - Paragraph justifying involvement
-## Liana van Teijlingen
+## Liana van Teijlingen - Role
 - Paragraph justifying involvement
