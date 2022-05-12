@@ -1,1 +1,1 @@
-Insert Team Photo *cringe*
+Insert Team Photo
