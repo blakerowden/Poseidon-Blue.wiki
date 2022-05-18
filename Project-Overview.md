@@ -1,5 +1,5 @@
 # Project and Scenario Description
-* Project and Scenario Description (e.g. what is the project)
+This project aims to use a mmW radar to track the occupancy of a room. This information must be uploaded to an online dashboard for viewing by the user. Both the number of occupants and their position in the room will be displayed, using Machine learning techniques to refine the information.
 # Key Performance Indicators
 * Run for up to 2 hours without crashing
 * Identify a person from 5 metres away with a range resolution of 20cm
@@ -8,12 +8,19 @@
 * View both current situation and history of room occupancy using online dashboard
 # System Overview
 ## Block Diagram of System
-![block_diagram](https://user-images.githubusercontent.com/68169898/168948762-315c7dca-f935-4ae0-9565-3f9c919bc92e.png)
+![block_diagram](https://user-images.githubusercontent.com/68169898/168948893-9baf5371-612a-4471-bf36-0d78b1031ea1.png)
+## Top-level Flow Diagram
 
-* System Overview (Hardware Architecture - block diagram of system, Top-level flow chart of software implementation (mote and PC).
 # Sensor Integration
-* Sensor Integration - What sensors are used? What type of data is required? How are the sensors integrated?
+## AWR1843 mmW Radar
+
 # Wireless Networking
-* Wireless Network Communication - What is the network topology used? What network protocols are used and how? What is sort of data rate is required? Should also include a message protocol diagram.
+## Network Topology
+
+## Network Protocol
+Data is passed from the radar to the Jetson Nano using USB serial
+Data is published to the online dashboard using MQTT Network Protocol.
+## Network Diagram
+
 # Algorithms
 * Algorithms schemes used - e.g. Machine learning approaches
