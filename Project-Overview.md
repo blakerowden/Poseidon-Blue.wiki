@@ -18,7 +18,8 @@ This project aims to use a mmW radar to track the occupancy of a room. This info
 ## Network Topology
 
 ## Network Protocol
-Data is passed from the radar to the Jetson Nano using USB serial
+Data is passed from the radar to the Jetson Nano using USB serial.
+
 Data is published to the online dashboard using MQTT Network Protocol.
 ## Network Diagram
 
