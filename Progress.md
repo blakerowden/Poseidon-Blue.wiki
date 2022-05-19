@@ -15,7 +15,10 @@
   <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing2.png" width="400" /> 
 </p>
 
-- Built a simple python application that uses the configuration generated from the API to visualise the doppler point cloud for a 10mx15m area running at 30fps. An example of this application functioning can be seen below
+- Built a simple python application that uses the configuration generated from the API to visualise the doppler point cloud for a 10mx15m area running at 30fps. An example of this application functioning can be seen below. In the image, you can see a doppler cluster shown from a team member sitting in front of the mmW radar.
+<p align="center">
+  <img width="1091" height="897" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/Screenshot%20from%202022-05-20%2000-08-26.png">
+</p> 
 - Tested the tracking and achieved high accuracy up to 8m
 
 ### Week 12
