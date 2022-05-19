@@ -13,7 +13,8 @@ This project aims to use a mmW radar to track the occupancy of a room. This info
 </p>
 The AWR1843BOOST mmW board is connected to the Jetson Nano via USB. The Jetson reads the configuration file and sends the configuration
 commands to radar via UART port 1. After the initialization sequence, the radar starts sending detection
-data to Jetson via UART port 2. The Jetson then publishes the results via MQTT to an online dashboard. Optionally point cloud and tracking data are saved to log files. 
+data to Jetson via UART port 2. The Jetson then publishes the results via MQTT to an online dashboard which can be accessed via a GUI running on a PC. Optionally point cloud and tracking data are saved to log files.
+
 ## Top-level Flow Diagram
 
 # Sensor Integration
