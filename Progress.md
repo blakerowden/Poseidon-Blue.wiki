@@ -1,11 +1,22 @@
 ### Week 10
-- Learning the basics of mmW.
-- Researching various approaches to apply mmW to "people tracking"
+- Learnt the basics of mmW; including, theory, operation, scope, and limitations.
+- Researched various approaches to apply mmW radar to the application of "people tracking"
+    - Decided to use **point cloud** data that could be processed through a particle filtering algorithm in order to identify a person
+    - Decided on using *Doppler* data to identify moving points in a room
+- Researched various methods of performing particle filtering and settled on the *DBSCAN* algorithm
+
 ### Week 11
-- Understanding how to operate the WR1843BOOST
-- Understanding the *R18** data input/output and data model
-- Connecting the WR1843 to the TI API and running a basic demo application to obtain ranging data in a graph
-- Using the API to change the configuration in order to achieve the best looking output for our use case
-- Built a simple python application that uses the configuration generated from the API to visualise basic object tracking
+- Learnt how to operate the WR1843BOOST including data input/output and data model
+- Connected the WR1843 to the well established Texas Instruments mmW API and ran a basic demo application to obtain ranging data in a graph
+- We then used this application to change various configurations in order to achieve the best-looking output for our use case. A screenshot of this testing process can be seen below.
+
+<p float="left">
+  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing1.png" width="500" />
+  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing2.png" width="500" /> 
+</p>
+
+- Built a simple python application that uses the configuration generated from the API to visualise the doppler point cloud for a 10mx15m area running at 30fps. An example of this application functioning can be seen below
+- Tested the tracking and achieved high accuracy up to 8m
+
 ### Week 12
 ### Week 13
