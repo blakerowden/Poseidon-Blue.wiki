@@ -30,4 +30,4 @@ Data is published to the online dashboard using MQTT Network Protocol.
 ## Network Diagram
 
 # Algorithms
-* Algorithms schemes used - e.g. Machine learning approaches
+* To cluster the point cloud generated from the mmW the DBSCAN algorithm was used. THE DBSCAN is a Density-Based Spatial Clustering of Applications with Noise, it finds core samples of high density and expands clusters from them. It was chosen as it is perfect for data which contains clusters of similar density.
