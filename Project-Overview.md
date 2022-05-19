@@ -5,11 +5,11 @@ This project aims to use a mmW radar to track the occupancy of a room. This info
 * Identify a person from 5 metres away with a range resolution of 20cm
 * Successfully approximate room occupancy with +/- 2 people
 * Have latency of less than 10 seconds between sensing and online dashboard update
-* View both current situation and history of room occupancy using online dashboard
+* View both current situation and history of room occupancy using an online dashboard
 # System Overview
 ## Block Diagram of System
 ![block_diagram](https://user-images.githubusercontent.com/68169898/168948893-9baf5371-612a-4471-bf36-0d78b1031ea1.png)
-mmW board is connected to the Jetson Nano via USB. The Jetson reads the configuration file and sends configuration
+The AWR1843BOOST mmW board is connected to the Jetson Nano via USB. The Jetson reads the configuration file and sends the configuration
 commands to radar via UART port 1. After the initialization sequence, the radar starts sending detection
 data to Jetson via UART port 2. The Jetson then publishes the results via MQTT to an online dashboard. Optionally point cloud and tracking data are saved to log files. 
 ## Top-level Flow Diagram
