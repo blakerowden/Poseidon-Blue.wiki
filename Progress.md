@@ -11,8 +11,8 @@
 - We then used this application to change various configurations in order to achieve the best-looking output for our use case. A screenshot of this testing process can be seen below.
 
 <p float="left">
-  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing1.png" width="500" />
-  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing2.png" width="500" /> 
+  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing1.png" width="400" />
+  <img src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/testing2.png" width="400" /> 
 </p>
 
 - Built a simple python application that uses the configuration generated from the API to visualise the doppler point cloud for a 10mx15m area running at 30fps. An example of this application functioning can be seen below
