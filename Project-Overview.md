@@ -28,7 +28,7 @@ The only sensor currently being utilised is the AWR1843 mmW Radar. The mmW radar
 
 The current network topology is very simple and does not require any complex protocols. Data is passed from the radar to the Jetson Nano using USB serial. Data is then published to the online dashboard using MQTT Network Protocol.
 <p align="center">
-  <img width="553" height="414" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/MQTT-Protocol-Commands.jpg">
+  <img width="414" height="414" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/MQTT-Protocol-Commands.jpg">
 </p>
 
 # Algorithms
