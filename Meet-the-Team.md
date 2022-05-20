@@ -7,4 +7,4 @@ Boston is responsible for incorporating an SKLearn algorithm with the mmWave clu
 Blake is responsible for the visualisation of the collected data received from the BOOST development board. This includes the parsing of raw data, generation of graphs and publishing of MQTT data to the dashboard for online viewing.
 
 ## Liana van Teijlingen - **Data Analyst**
-Liana is responsible for management and development of the online viewing platform. She will ensure that the information is easily viewable and presented in a useful way for the user. 
+Liana is responsible for management and development of the online viewing platform. She will ensure that the information published using MQTT is used correctly and presented in a useful way for the user. 
