@@ -14,7 +14,7 @@ This project aims to use a mmW radar to track the occupancy of a room. This info
 # System Overview
 ## Block Diagram of System
 <p align="center">
-  <img width="547" height="267" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/BlockDiagram.drawio.png">
+  <img width="547" height="267" src="https://user-images.githubusercontent.com/68169898/169455693-ac0e923d-616d-4a3b-abf6-0aa7abfd0d33.png">
 </p>
 The AWR1843BOOST mmW board is connected to the Jetson Nano via USB. The Jetson reads the configuration file and sends the configuration
 commands to radar via UART port 1. After the initialization sequence, the radar starts sending detection
