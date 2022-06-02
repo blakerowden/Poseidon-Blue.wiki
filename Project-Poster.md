@@ -1,1 +1,1 @@
-[Poster Link](Poster.pdf)
+[Poster](https://github.com/blakerowden/Poseidon-Blue/blob/main/Poster.pdf)
