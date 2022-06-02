@@ -12,4 +12,5 @@ Please see the navigation pane on the right to get started
 <p align="left">
   <img width="952" height="672" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/poster.png">
 </p>
+
 [Download Poster Here](https://github.com/blakerowden/Poseidon-Blue/blob/main/Poster.pdf)
