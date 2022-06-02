@@ -8,6 +8,7 @@ Welcome to the **Posideon-Blue** wiki. This project is **Indoor Room Occupancy T
 
 Please see the navigation pane on the right to get started
 
-## Questions or need help?
-
-Good luck fam.
+## Project Poster
+<p align="left">
+  <img width="952" height="672" src="https://github.com/blakerowden/Poseidon-Blue/blob/main/images/poster.png">
+</p>
