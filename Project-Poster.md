@@ -1,1 +1,0 @@
-[Poster](https://github.com/blakerowden/Poseidon-Blue/blob/main/Poster.pdf)
