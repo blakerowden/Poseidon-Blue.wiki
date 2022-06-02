@@ -21,6 +21,3 @@
 </p>
 
 - Tested the tracking and achieved high accuracy up to 8m, with 3 people.
-
-### Week 12
-### Week 13
